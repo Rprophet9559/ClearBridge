@@ -12,7 +12,7 @@ Date: 10/12
 
 | Spaces-only request | I typed space multiple times in the submission box before clicking "review request" | ClearBridge gave me the same error message as before, prompting me to speak or write a command |
 
-| Processing status | I clicked "Listen for 6 seconds" | The voice to text recorder was not able to recognize and properly translate my speech |
+| Processing status | Submitted a request to the text box | The processing box stated "awaiting approval for requested action" in a white font on a white background (need to change font) |
 
 Evidence: 
 Four screenshot files submitted
