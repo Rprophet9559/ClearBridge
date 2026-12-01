@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="clearbridge-token" content="__SESSION_TOKEN__"><title>ClearBridge</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><header><a class="brand" href="/">ClearBridge<span>One request. Your approval.</span></a><span class="badge" id="mode">Connecting</span></header>
+<main><section class="intro"><p class="eyebrow">YOUR COMPUTER, AT YOUR PACE</p><h1>What would you like to do?</h1><p>Say it or type it. Review the action, then decide what happens next.</p></section>
+<div class="layout"><section class="card" aria-labelledby="request-title"><h2 id="request-title">Your request</h2>
+<p id="privacy">In LLM mode, submitted text goes to OpenAI. Microphone recording may send audio to your browser's speech provider. Optional spoken feedback sends only fixed status phrases to Google. Do not enter passwords or private information.</p>
+<label for="request">Speak or type one simple task</label><textarea id="request" maxlength="2000" rows="4" placeholder="For example: Please type Hello world" aria-describedby="privacy"></textarea>
+<div class="examples" aria-label="Example requests"><button type="button" data-example="Please type Hello world">Type a greeting</button><button type="button" data-example="Press the tab key">Press Tab</button><button type="button" data-example="Wait for 2 seconds">Wait two seconds</button></div>
+<div class="buttons"><button type="button" id="listen" class="secondary">Start microphone</button><button type="button" id="review">Review request</button><button type="button" id="cancel" class="quiet" disabled>Cancel request</button></div>
+<p id="status" role="status" aria-live="polite">Connecting to the local application...</p>
+<section class="preview" aria-labelledby="preview-title"><h2 id="preview-title">Review before approving</h2><p id="proposal">Your proposed action will appear here.</p><p id="expiry"></p><button type="button" id="approve" disabled>Approve this action</button></section>
+<p class="hint">Live actions work only inside the ClearBridge practice window. Click coordinates are measured from its upper-left client corner; no screen recognition is used.</p>
+</section><aside><section class="card" aria-labelledby="settings-title"><h2 id="settings-title">Your settings</h2>
+<label class="check"><input id="practice" type="checkbox" checked> Practice mode</label><p>No computer input is sent while practice mode is on. It starts on every time.</p>
+<label class="check"><input id="voice" type="checkbox"> Spoken feedback (Google)</label><label for="volume">Feedback volume</label><input id="volume" type="range" min="0" max="1" step="0.1" value="0.7">
+<button type="button" id="save-settings" class="secondary">Save settings</button><button type="button" id="target" class="secondary">Open practice window</button>
+<p class="hint">For live input: open the practice window first, turn practice mode off, and review again. After approval, you have five seconds to focus its text box. Moving, closing, covering or leaving the target stops input.</p>
+</section><section class="card" aria-labelledby="history-title"><h2 id="history-title">Recent activity</h2><p>Only action types and outcomes are saved. Request text and audio are not stored.</p><ol id="history"><li>No activity yet.</li></ol></section></aside></div>
+<footer>ClearBridge version 1.0 · Local Windows application · Single-step assistance</footer></main></body></html>

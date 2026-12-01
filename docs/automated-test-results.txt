@@ -1,0 +1,39 @@
+test_US1_blank_rejected (test_acceptance.AcceptanceTests.test_US1_blank_rejected) ... ok
+test_US1_nonempty_preview (test_acceptance.AcceptanceTests.test_US1_nonempty_preview) ... ok
+test_cancel_before_submission_prevents_late_request (test_acceptance.AcceptanceTests.test_cancel_before_submission_prevents_late_request) ... ok
+test_cancel_during_countdown (test_acceptance.AcceptanceTests.test_cancel_during_countdown) ... ok
+test_cancel_during_interpretation (test_acceptance.AcceptanceTests.test_cancel_during_interpretation) ... ok
+test_cancel_prevents_approval (test_acceptance.AcceptanceTests.test_cancel_prevents_approval) ... ok
+test_changed_target_cannot_run (test_acceptance.AcceptanceTests.test_changed_target_cannot_run) ... ok
+test_duplicate_request_id_rejected (test_acceptance.AcceptanceTests.test_duplicate_request_id_rejected) ... ok
+test_edit_invalidates_approval_on_backend (test_acceptance.AcceptanceTests.test_edit_invalidates_approval_on_backend) ... ok
+test_execution_failure_reported (test_acceptance.AcceptanceTests.test_execution_failure_reported) ... ok
+test_expired_action_cannot_run (test_acceptance.AcceptanceTests.test_expired_action_cannot_run) ... ok
+test_history_omits_input_and_action_parameters (test_acceptance.AcceptanceTests.test_history_omits_input_and_action_parameters) ... ok
+test_input_length_limited (test_acceptance.AcceptanceTests.test_input_length_limited) ... ok
+test_invalid_parameters (test_acceptance.AcceptanceTests.test_invalid_parameters) ... ok
+test_live_executes_once (test_acceptance.AcceptanceTests.test_live_executes_once) ... ok
+test_model_output_revalidated (test_acceptance.AcceptanceTests.test_model_output_revalidated) ... ok
+test_no_execution_before_approval (test_acceptance.AcceptanceTests.test_no_execution_before_approval) ... ok
+test_openai_rejects_conflicting_fields (test_acceptance.AcceptanceTests.test_openai_rejects_conflicting_fields) ... ok
+test_openai_request_contract (test_acceptance.AcceptanceTests.test_openai_request_contract) ... ok
+test_parameters_and_boundary_values (test_acceptance.AcceptanceTests.test_parameters_and_boundary_values) ... ok
+test_practice_never_executes (test_acceptance.AcceptanceTests.test_practice_never_executes) ... ok
+test_restart_discards_pending_and_starts_practice (test_acceptance.AcceptanceTests.test_restart_discards_pending_and_starts_practice) ... ok
+test_settings_change_invalidates_pending (test_acceptance.AcceptanceTests.test_settings_change_invalidates_pending) ... ok
+test_settings_persist_without_credentials (test_acceptance.AcceptanceTests.test_settings_persist_without_credentials) ... ok
+test_superseded_request_cannot_run (test_acceptance.AcceptanceTests.test_superseded_request_cannot_run) ... ok
+test_timeout_discards_interpretation (test_acceptance.AcceptanceTests.test_timeout_discards_interpretation) ... ok
+test_cross_site_navigation_rejected (test_acceptance.HttpTests.test_cross_site_navigation_rejected) ... ok
+test_http_submission_approval_and_history (test_acceptance.HttpTests.test_http_submission_approval_and_history) ... ok
+test_missing_origin_on_mutation_rejected (test_acceptance.HttpTests.test_missing_origin_on_mutation_rejected) ... ok
+test_missing_session_token_rejected (test_acceptance.HttpTests.test_missing_session_token_rejected) ... ok
+test_page_and_assets_served (test_acceptance.HttpTests.test_page_and_assets_served) ... ok
+test_unknown_route_is_404 (test_acceptance.HttpTests.test_unknown_route_is_404) ... ok
+test_wrong_host_rejected (test_acceptance.HttpTests.test_wrong_host_rejected) ... ok
+test_wrong_origin_rejected (test_acceptance.HttpTests.test_wrong_origin_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 4.866s
+
+OK
